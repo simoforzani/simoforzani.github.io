@@ -3,12 +3,13 @@
   nella pagina /contatti/ dedicata.
 {%- endcomment -%}
 {%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
+{%- assign titolo_tag = include.titolo_tag | default: "h2" -%}
 <section class="sezione sezione--crema" id="contatti">
     <div class="contenitore">
 
         <div class="sezione__intro rivela">
             <span class="occhiello">Contatti</span>
-            <h2>Parliamone</h2>
+            <{{ titolo_tag }}>Parliamone</{{ titolo_tag }}>
             <p>
                 Se hai un dubbio o vuoi capire se un percorso può essere utile,
                 scrivimi o chiamami: il primo contatto non impegna a nulla.
@@ -64,13 +65,24 @@
                 </p>
             </div>
 
-            <div class="contatti__mappa">
-                <iframe
-                    src="https://maps.google.com/maps?q=Via%20Santa%20Rita%201%2C%2028024%20Gozzano%20NO&amp;hl=it&amp;z=16&amp;output=embed"
-                    title="Mappa dello studio in via Santa Rita 1, Gozzano (NO)"
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    allowfullscreen></iframe>
+            <div class="contatti__mappa" aria-label="Indicazioni per raggiungere lo studio">
+                <div class="contatti__mappa-card">
+                    <span class="occhiello">Dove ricevo</span>
+                    <p class="contatti__mappa-titolo">{{ site.address }}</p>
+                    {%- if site.address_note %}
+                    <p>{{ site.address_note }}</p>
+                    {%- endif %}
+                    <p>
+                        Lo studio si trova a Gozzano, in una posizione comoda da raggiungere
+                        anche da Borgomanero e dall'area del Lago d'Orta.
+                    </p>
+                    <a class="bottone bottone--vuoto"
+                       href="https://maps.google.com/?q=Via+Santa+Rita+1,+28024+Gozzano+NO"
+                       target="_blank" rel="noopener">
+                        {% include moderno/icona.html nome="luogo" %}
+                        Apri le indicazioni su Google Maps
+                    </a>
+                </div>
             </div>
 
         </div>
