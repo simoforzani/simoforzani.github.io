@@ -583,6 +583,17 @@ a:hover { color: var(--verde-scuro); }
 
 .metodo p { margin: 0; font-size: .97rem; color: var(--testo-tenue); }
 
+.metodo__firma {
+    max-width: 640px;
+    margin: clamp(3rem, 6vw, 4.5rem) auto 0;
+    text-align: center;
+    font-family: var(--font-titoli);
+    font-style: italic;
+    font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+    line-height: 1.5;
+    color: var(--verde);
+}
+
 /* ==========================================================================
    10. Contatti
    ========================================================================== */
