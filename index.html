@@ -1,11 +1,149 @@
 ---
-layout: page
+layout: moderno
 lang: it
 title: Simona Forzani psicologa
 description: >-
-  Psicologa dell'età evolutiva a Gozzano (NO). Accompagno bambini, ragazzi e famiglie
-  in percorsi su DSA, metodo di studio e potenziamento delle abilità.
+  Psicologa dell'età evolutiva a Gozzano (NO). Valutazione DSA, metodo di studio,
+  potenziamento delle abilità e sostegno per bambini, ragazzi e famiglie.
+permalink: /
 ---
 
-{% include chisono.html %}
-{% include contact.html %}
+<!-- ===================== Hero ===================== -->
+<section class="hero">
+    <span class="blob blob--menta"></span>
+    <span class="blob blob--pesca"></span>
+    <span class="blob blob--azzurro"></span>
+
+    <div class="contenitore hero__interno">
+        {% include moderno/germoglio.html classe="hero__germoglio" titolo="Germoglio, simbolo della crescita" %}
+
+        <span class="hero__soprannome">Dott.ssa</span>
+        <h1>Simona Forzani</h1>
+        <p class="hero__ruolo">Psicologa dell'età evolutiva</p>
+
+        <ul class="hero__tag">
+            <li>DSA</li>
+            <li>Apprendimento</li>
+            <li>Genitorialità</li>
+        </ul>
+
+        {%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
+        <div class="hero__azioni">
+            <a class="bottone bottone--pieno" href="{{ wa | strip }}" target="_blank" rel="noopener">
+                {% include moderno/icona.html nome="whatsapp" %}
+                Scrivimi su WhatsApp
+            </a>
+            <a class="bottone bottone--vuoto" href="#servizi">Scopri i percorsi</a>
+        </div>
+        <p class="hero__nota">Oppure chiamami al <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
+    </div>
+</section>
+
+<!-- ===================== Citazione ===================== -->
+<section class="citazione">
+    <div class="contenitore contenitore--stretto">
+        <blockquote>
+            Ogni bambino ha risorse preziose.<br>
+            A volte serve solo qualcuno che lo accompagni a scoprirle e a farle fiorire.
+        </blockquote>
+    </div>
+</section>
+
+<!-- ===================== Chi sono ===================== -->
+<section class="sezione" id="chi-sono">
+    <div class="contenitore">
+        <div class="presentazione rivela">
+
+            <div class="presentazione__foto">
+                <img src="{{ site.baseurl }}/img/Simona_Ritratto.jpeg"
+                     alt="Ritratto di Simona Forzani, psicologa dell'età evolutiva"
+                     width="1066" height="1600" loading="lazy">
+            </div>
+
+            <div class="presentazione__testo">
+                <span class="occhiello">Mi presento</span>
+                <h2>Chi sono</h2>
+                <p>
+                    Sono Simona Forzani, psicologa dell'età evolutiva. Accompagno bambini, ragazzi e le
+                    loro famiglie in percorsi che hanno un obiettivo semplice ma importante: permettere a
+                    ogni studente di esprimere il proprio potenziale e di vivere la scuola con maggiore
+                    serenità.
+                </p>
+                <p>
+                    Offro uno spazio accogliente e competente, in cui ogni bambino possa sentirsi
+                    ascoltato e compreso. Aiuto lo studente a conoscersi, a valorizzare i propri punti di
+                    forza e a costruire, passo dopo passo, fiducia in sé e autonomia.
+                </p>
+                <p class="presentazione__firma">In una parola, lo aiuto a fiorire.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================== Servizi ===================== -->
+<section class="sezione sezione--crema" id="servizi">
+    <div class="contenitore">
+
+        <div class="sezione__intro rivela">
+            <span class="occhiello">Come posso aiutarti</span>
+            <h2>I percorsi che propongo</h2>
+            <p>
+                Ogni percorso parte da un primo colloquio conoscitivo, per capire insieme
+                di che cosa c'è davvero bisogno.
+            </p>
+        </div>
+
+        {% include moderno/servizi-griglia.html %}
+
+    </div>
+</section>
+
+<!-- ===================== Come lavoro ===================== -->
+<section class="sezione" id="metodo">
+    <div class="contenitore">
+
+        <div class="sezione__intro rivela">
+            <span class="occhiello">Il mio modo di lavorare</span>
+            <h2>Nessuna strategia vale per tutti</h2>
+            <p>
+                Ogni bambino e ragazzo è unico, per cui non esistono strategie valide
+                in modo universale.
+            </p>
+        </div>
+
+        <ul class="metodo rivela">
+            <li>
+                <h3>Capire chi ho davanti</h3>
+                <p>
+                    Per questo è importante comprendere le caratteristiche di ciascuno,
+                    individuare ciò che funziona meglio e gli aspetti che possono essere sostenuti.
+                </p>
+            </li>
+            <li>
+                <h3>Costruire autonomia</h3>
+                <p>
+                    L'obiettivo non è solo migliorare il rendimento scolastico, ma aiutare lo
+                    studente a conoscere il proprio modo di imparare, diventare sempre più
+                    autonomo e acquisire fiducia nelle proprie capacità.
+                </p>
+            </li>
+            <li>
+                <h3>Lavorare insieme</h3>
+                <p>
+                    Credo inoltre che la collaborazione tra famiglia, scuola e professionista sia
+                    un valore fondamentale: quando tutti lavorano nella stessa direzione,
+                    il percorso diventa più efficace.
+                </p>
+            </li>
+        </ul>
+
+        <p class="metodo__firma rivela">
+            Ogni bambino ha risorse preziose.<br>
+            A volte serve solo qualcuno che lo aiuti a scoprirle e a farle fiorire.
+        </p>
+
+    </div>
+</section>
+
+{% include moderno/contatti.html %}

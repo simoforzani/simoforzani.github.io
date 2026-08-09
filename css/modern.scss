@@ -753,7 +753,108 @@ a:hover { color: var(--verde-scuro); }
 .piede__legale p { margin: 0; }
 
 /* ==========================================================================
-   12. Comparsa progressiva alla lettura
+   12. Pagine di contenuto (servizi, FAQ, 404...)
+   ========================================================================== */
+
+/* Le sezioni con id sono bersaglio di link interni: non le si vuole
+   nascondere sotto la navbar sticky */
+section[id] { scroll-margin-top: 90px; }
+
+.articolo {
+    padding-block: clamp(3rem, 7vw, 5rem);
+}
+
+.articolo > .contenitore > .occhiello { display: block; text-align: center; }
+
+.articolo h1 {
+    text-align: center;
+    color: var(--verde);
+    margin-bottom: 2.5rem;
+}
+
+.articolo .faq-q {
+    font-family: var(--font-testo);
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: var(--inchiostro);
+    margin: 2.5rem 0 .7rem;
+}
+
+.articolo .icon-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.4rem;
+    display: grid;
+    gap: .6rem;
+}
+
+.articolo .icon-list li {
+    position: relative;
+    padding-left: 1.6rem;
+}
+
+.articolo .icon-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .6em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--verde-chiaro);
+}
+
+.articolo__torna {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--bordo);
+}
+
+.articolo__torna a {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.icona-torna { transform: scaleX(-1); }
+
+/* Stato "in aggiornamento": stessa funzione di prima, palette nuova */
+.bozza-notice {
+    background-color: var(--verde-tenue);
+    border: 1px dashed rgba(31, 90, 50, .35);
+    border-radius: var(--raggio-s);
+    padding: 1rem 1.3rem;
+    margin-bottom: 2rem;
+    font-size: .95rem;
+}
+
+.badge-bozza {
+    display: inline-block;
+    font-family: var(--font-testo);
+    font-size: .7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: #fff;
+    background-color: var(--verde);
+    border-radius: 3px;
+    padding: .2em .55em;
+    margin-right: .5em;
+    vertical-align: middle;
+}
+
+/* Pagina 404 */
+.errore-404 {
+    text-align: center;
+    padding-block: clamp(4rem, 10vw, 7rem);
+}
+
+.errore-404 .germoglio { width: 72px; margin: 0 auto 1.5rem; }
+
+/* ==========================================================================
+   13. Comparsa progressiva alla lettura
    ========================================================================== */
 
 .rivela {

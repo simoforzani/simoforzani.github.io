@@ -1,24 +1,25 @@
 ---
-layout: page
+layout: moderno
 lang: it
 title: Servizi
 description: >-
   Valutazione DSA, metodo di studio, potenziamento delle abilità, sostegno psicologico e consulenza online per bambini, ragazzi e famiglie a Gozzano (NO).
 permalink: /servizi/
 ---
-<section class="bg-white" id="servizi">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-10 col-lg-offset-1">
-                <h2 class="section-heading text-center"><b>Servizi</b></h2>
-                <hr>
-                <p>
-                    Sono psicologa dell’età evolutiva e da anni mi occupo di difficoltà di apprendimento,
-                    DSA, metodo di studio e plusdotazione.
-                </p>
-                <p>Questi sono i miei servizi, clicca sul nome per scoprire di più:</p>
-                {% include servizi-list.html %}
-            </div>
+
+<section class="sezione" id="servizi">
+    <div class="contenitore">
+
+        <div class="sezione__intro rivela">
+            <span class="occhiello">Servizi</span>
+            <h1>Come posso aiutarti</h1>
+            <p>
+                Sono psicologa dell'età evolutiva e da anni mi occupo di difficoltà di apprendimento,
+                DSA, metodo di studio e plusdotazione. Clicca su un percorso per scoprire di più.
+            </p>
         </div>
+
+        {% include moderno/servizi-griglia.html %}
+
     </div>
 </section>

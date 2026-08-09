@@ -3,7 +3,7 @@
 <nav class="nav" id="nav">
     <div class="contenitore nav__interno">
 
-        <a class="nav__marchio" href="{{ base }}/anteprima/">
+        <a class="nav__marchio" href="{{ base }}/">
             {% include moderno/germoglio.html %}
             <span>
                 <span class="nav__nome">Simona Forzani</span>
@@ -17,10 +17,10 @@
         </button>
 
         <ul class="nav__voci" id="navVoci">
-            <li><a href="#chi-sono">Chi sono</a></li>
-            <li><a href="#servizi">Servizi</a></li>
-            <li><a href="#metodo">Come lavoro</a></li>
-            <li><a href="{{ base }}/diconodime">Dicono di me</a></li>
+            <li><a href="{{ base }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Chi sono</a></li>
+            <li><a href="{{ base }}/servizi/"{% if page.url contains "/servizi" or page.url contains "/valutazione" or page.url contains "/metododistudio" or page.url contains "/potenziamento" or page.url contains "/consulenzagenitori" or page.url contains "/plusdotazione" or page.url contains "/sostegnopsicologico" %} aria-current="page"{% endif %}>Servizi</a></li>
+            <li><a href="{{ base }}/diconodime/"{% if page.url contains "/diconodime" %} aria-current="page"{% endif %}>Dicono di me</a></li>
+            <li><a href="{{ base }}/contatti/"{% if page.url contains "/contatti" %} aria-current="page"{% endif %}>Contatti</a></li>
             <li>
                 <a class="bottone bottone--pieno" href="{{ wa | strip }}"
                    target="_blank" rel="noopener">

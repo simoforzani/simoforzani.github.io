@@ -12,9 +12,13 @@
                     </span>
                 </div>
                 <ul class="piede__social">
-                    <li><a href="https://www.facebook.com/simonaforzanipsicologa" target="_blank" rel="noopener" aria-label="Seguimi su Facebook">{% include moderno/icona.html nome="facebook" %}</a></li>
-                    <li><a href="https://www.linkedin.com/in/simonaforzani/" target="_blank" rel="noopener" aria-label="Il mio profilo LinkedIn">{% include moderno/icona.html nome="linkedin" %}</a></li>
-                    <li><a href="mailto:{{ site.email }}" aria-label="Scrivimi una email">{% include moderno/icona.html nome="email" %}</a></li>
+                    {%- for account in site.data.social %}
+                    <li>
+                        <a href="{{ account.link }}" aria-label="{{ account.label }}"{% if account.link contains "http" %} target="_blank" rel="noopener"{% endif %}>
+                            {% include moderno/icona.html nome=account.icona %}
+                        </a>
+                    </li>
+                    {%- endfor %}
                 </ul>
             </div>
 

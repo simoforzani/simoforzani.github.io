@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: moderno
 lang: it
 title: Plusdotazione
 description: >-
@@ -7,12 +7,10 @@ description: >-
 permalink: /plusdotazione/
 ---
 
-<section class="bg-white" id="plusdotazione">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-10 col-lg-offset-1">
-                <h2 class="section-heading text-center"><b>Plusdotazione</b></h2>
-                <hr>
+<section class="sezione articolo" id="plusdotazione">
+    <div class="contenitore contenitore--stretto">
+        <span class="occhiello">Servizi</span>
+        <h1>Plusdotazione</h1>
 
                 <h3 class="faq-q">Quando può essere utile?</h3>
                 <p>Può essere utile se tuo/a figlio/a:</p>
@@ -60,10 +58,8 @@ permalink: /plusdotazione/
                     equilibrio tra punti di forza e difficoltà.
                 </p>
 
-                <p>
-                    <a href="{{ site.baseurl }}/servizi"><b>Torna ai Servizi</b></a>
-                </p>
-            </div>
-        </div>
+        <p class="articolo__torna">
+            <a href="{{ site.baseurl }}/servizi/">{% include moderno/icona.html nome="freccia" classe="icona-torna" %} Torna ai Servizi</a>
+        </p>
     </div>
 </section>

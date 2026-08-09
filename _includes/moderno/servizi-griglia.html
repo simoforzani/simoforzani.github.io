@@ -1,0 +1,18 @@
+{%- comment -%}
+  Griglia delle schede servizio: usata sia in home sia nella pagina /servizi/,
+  così restano sempre sincronizzate con _data/servizi.yml.
+{%- endcomment -%}
+<ul class="servizi">
+    {%- for servizio in site.data.servizi %}{% unless servizio.bozza %}
+    <li class="rivela">
+        <a class="servizio" href="{{ site.baseurl }}{{ servizio.url }}">
+            {% include moderno/icona.html nome=servizio.icona classe="servizio__icona" %}
+            <h3>{{ servizio.nome }}</h3>
+            <p>{{ servizio.descrizione }}</p>
+            <span class="servizio__link">
+                Scopri di più {% include moderno/icona.html nome="freccia" %}
+            </span>
+        </a>
+    </li>
+    {% endunless %}{% endfor -%}
+</ul>

@@ -1,11 +1,11 @@
-- social: fas fa-envelope
+- icona: email
   label: Scrivimi una email
   link: mailto:simo.forzani@hotmail.it
 
-- social: fab fa-facebook-f
+- icona: facebook
   label: Seguimi su Facebook
   link: https://www.facebook.com/simonaforzanipsicologa
 
-- social: fab fa-linkedin-in
+- icona: linkedin
   label: Il mio profilo LinkedIn
   link: https://www.linkedin.com/in/simonaforzani/

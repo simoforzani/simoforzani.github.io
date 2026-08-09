@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: moderno
 lang: it
 title: Consulenza ai genitori
 description: >-
@@ -7,12 +7,10 @@ description: >-
 permalink: /consulenzagenitori/
 ---
 
-<section class="bg-white" id="consulenzagenitori">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-10 col-lg-offset-1">
-                <h2 class="section-heading text-center"><b>Consulenza ai genitori</b></h2>
-                <hr>
+<section class="sezione articolo" id="consulenzagenitori">
+    <div class="contenitore contenitore--stretto">
+        <span class="occhiello">Servizi</span>
+        <h1>Consulenza ai genitori</h1>
 
                 <h3 class="faq-q">Quando può essere utile?</h3>
                 <p>Può essere utile se:</p>
@@ -48,10 +46,8 @@ permalink: /consulenzagenitori/
                     di difficoltà personale più esteso.
                 </p>
 
-                <p>
-                    <a href="{{ site.baseurl }}/servizi"><b>Torna ai Servizi</b></a>
-                </p>
-            </div>
-        </div>
+        <p class="articolo__torna">
+            <a href="{{ site.baseurl }}/servizi/">{% include moderno/icona.html nome="freccia" classe="icona-torna" %} Torna ai Servizi</a>
+        </p>
     </div>
 </section>
