@@ -99,6 +99,13 @@ aside {
             color: rgba(white, .7);
         }
     }
+    // Il logo è un'immagine (non testo): manteniamo le proporzioni originali
+    // invece di farlo schiacciare nell'altezza fissa di Bootstrap.
+    .navbar-header img.navbar-brand {
+        height: 40px;
+        width: auto;
+        padding: 5px 15px;
+    }
     .nav {
         > li {
             > a,
@@ -377,23 +384,152 @@ header {
     }
 }
 
-.tema {
-        position: relative;
-        width: 100%;
-        min-height: auto;
-        @include background-cover;
-        background-position: center;
-        background-image: url('../img/hawaii.jpg');
+// Domande delle pagine servizi
+.faq-q {
+    @include sans-serif-font;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.4;
+    color: $theme-dark;
+    margin-top: 40px;
+    margin-bottom: 10px;
 }
 
-.rsvp {
-    position: relative;
+.servizi-list {
+    margin-bottom: 20px;
+}
+
+// Liste con icona a penna: elenco servizi, "quando può essere utile",
+// "quali abilità si possono potenziare"
+.icon-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+    li {
+        position: relative;
+        padding-left: 30px;
+        margin-bottom: 10px;
+        &::before {
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            content: "\f304"; // fa-pen
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: $theme-primary;
+        }
+    }
+}
+
+// Segnala i servizi il cui testo è ancora una bozza da rivedere
+.badge-bozza {
+    display: inline-block;
+    @include sans-serif-font;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: white;
+    background-color: $theme-primary;
+    border-radius: 3px;
+    padding: 2px 8px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.bozza-notice {
+    background-color: rgba($theme-primary, .1);
+    border: 1px dashed $theme-primary;
+    border-radius: 4px;
+    padding: 15px 20px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+// Immagini: mai più larghe del contenitore
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+// Logo nell'header della home
+.header-logo {
+    width: 40%;
+    min-width: 220px;
+}
+
+// Immagine affiancata al testo, che passa a piena larghezza su mobile
+.img-side {
+    display: block;
     width: 100%;
-    min-height: auto;
-    @include background-cover;
-    background-position: center;
-    background-image: url('../img/rsvp.jpg');
+    margin: 0 auto 20px;
+    @media (min-width: 768px) {
+        float: right;
+        width: 45%;
+        margin: 0 0 20px 30px;
+    }
+}
+
+// Embed responsive (mappa Google)
+.embed-responsive {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding-bottom: 75%; // rapporto 4:3
+    overflow: hidden;
+    iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+}
+
+// Footer
+footer {
+    background-color: $theme-dark;
+    color: rgba(white, .8);
+    padding: 40px 0;
     text-align: center;
+    .social-buttons {
+        padding-left: 0;
+        margin-bottom: 20px;
+        li {
+            margin: 0 8px;
+        }
+        a {
+            display: inline-block;
+            width: 44px;
+            height: 44px;
+            line-height: 44px;
+            border-radius: 50%;
+            background-color: rgba(white, .1);
+            color: white;
+            font-size: 18px;
+            &:hover,
+            &:focus {
+                background-color: $theme-primary;
+                color: white;
+            }
+        }
+    }
+    .footer-info {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 0;
+        color: rgba(white, .8);
+        a {
+            color: white;
+            text-decoration: underline;
+            &:hover,
+            &:focus {
+                color: rgba(white, .8);
+            }
+        }
+    }
 }
 
 // Bootstrap Overrides
@@ -428,9 +564,14 @@ header {
 }
 
 // Contact
-#contact .fa {
-    color: $theme-dark;
-    font-size: 4em;
+#contatti .contact-list {
+    .fas,
+    .fab {
+        color: $theme-dark;
+    }
+    > div {
+        margin-bottom: 30px;
+    }
 }
 
 // Extras

@@ -1,9 +1,22 @@
 # Site settings
 title: Simona Forzani Psicologa
-email:
-description: Psicologa # this means to ignore newlines until "baseurl:"
-# baseurl: https://simoforzani.github.io # the subpath of your site, e.g. /blog/
-url: http://simonafozanipsicologa.it # the base hostname & protocol for your site
+email: simo.forzani@hotmail.it
+description: >-
+  Psicologa dell'età evolutiva a Gozzano (NO). Valutazione DSA, metodo di studio,
+  potenziamento delle abilità e sostegno per bambini, ragazzi e famiglie.
+# baseurl: "" # the subpath of your site, e.g. /blog/
+url: https://www.simonaforzanipsicologa.it # the base hostname & protocol for your site
+lang: it
+
+# Contatti e sede (usati in tutto il sito: modifica solo qui)
+phone: "+39 320 210 32 22"
+phone_link: "+393202103222"
+address: Via Santa Rita 1, 28024 Gozzano (NO)
+address_note: presso Studio Kairos
+
+# Dati professionali obbligatori: compila quando li hai e compariranno nel footer
+albo: "Ordine degli Psicologi della Lombardia n. 19170"
+piva: # es. "IT01234567890"
 
 twitter_username:
 github_username:

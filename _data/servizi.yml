@@ -1,0 +1,20 @@
+# Elenco dei servizi: unica fonte per la home e per la pagina Servizi.
+# Per aggiungerne uno, crea la pagina in _pages/ e aggiungi una voce qui.
+
+- nome: Valutazioni degli apprendimenti e DSA
+  url: /valutazione
+
+- nome: Metodo di studio
+  url: /metododistudio
+
+- nome: Potenziamento
+  url: /potenziamento
+
+- nome: Consulenza ai genitori
+  url: /consulenzagenitori
+
+- nome: Plusdotazione
+  url: /plusdotazione
+
+- nome: Sostegno psicologico
+  url: /sostegnopsicologico

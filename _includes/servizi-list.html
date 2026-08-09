@@ -1,0 +1,10 @@
+<ul class="icon-list servizi-list">
+    {% for servizio in site.data.servizi %}
+    {% unless servizio.bozza %}
+    <li>
+        <a href="{{ site.baseurl }}{{ servizio.url }}"><b>{{ servizio.nome }}</b></a>
+    </li>
+    {% endunless %}
+    {% endfor %}
+</ul>
+<p>Clicca su ogni servizio per avere maggiori informazioni.</p>
