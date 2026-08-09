@@ -22,6 +22,25 @@ all'indirizzo [www.simonaforzanipsicologa.it](https://www.simonaforzanipsicologa
 - `js/moderno.js` — menu mobile, ombra della navbar allo scroll e comparsa
   progressiva delle sezioni: vanilla JS, nessuna libreria.
 - `img/` — immagini del sito.
+- `fonts/` — Playfair Display e Poppins ospitati sul nostro dominio, così il
+  sito non chiama Google e i dati dei visitatori non escono verso terzi.
+
+### Rigenerare i font
+
+I file in `fonts/` sono in formato woff2 e contengono solo i caratteri
+latini: 72 KB in tutto, contro gli 830 KB degli stessi font in `.ttf`.
+Servono solo se un giorno occorressero altri pesi o un altro alfabeto.
+Si parte dai `.ttf` scaricabili da [Google Fonts](https://fonts.google.com):
+
+```bash
+pip install fonttools brotli
+pyftsubset playfair-display-500.ttf \
+  --unicodes='U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD' \
+  --layout-features='*' --flavor=woff2 \
+  --output-file=playfair-display-500.woff2
+```
+
+Poi si aggiunge il relativo blocco `@font-face` in cima a `css/modern.scss`.
 
 ## Vedere il sito in locale
 

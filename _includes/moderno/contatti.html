@@ -47,17 +47,11 @@
                             </span>
                         </a>
                     </li>
-                    <li>
-                        <a href="https://maps.google.com/?q=Via+Santa+Rita+1,+28024+Gozzano+NO"
-                           target="_blank" rel="noopener">
-                            {% include moderno/icona.html nome="luogo" %}
-                            <span>
-                                <span class="contatti__etichetta">Studio</span>
-                                <span class="contatti__valore">{{ site.address }}</span><br>
-                                {{ site.address_note }}
-                            </span>
-                        </a>
-                    </li>
+                    {%- comment -%}
+                      Niente voce "Studio" qui: l'indirizzo sta nella scheda
+                      "Dove ricevo" accanto, che porta anche le indicazioni.
+                      Ripeterlo dava due schede identiche di fila.
+                    {%- endcomment -%}
                 </ul>
                 <p class="contatti__nota">
                     Se sei troppo lontano, possiamo organizzare un <strong>incontro online</strong>:
@@ -65,13 +59,12 @@
                 </p>
             </div>
 
-            <div class="contatti__mappa" aria-label="Indicazioni per raggiungere lo studio">
-                <div class="contatti__mappa-card">
-                    <span class="occhiello">Dove ricevo</span>
-                    <p class="contatti__mappa-titolo">{{ site.address }}</p>
-                    {%- if site.address_note %}
-                    <p>{{ site.address_note }}</p>
-                    {%- endif %}
+            <div class="contatti__mappa">
+                {% include moderno/icona.html nome="luogo" %}
+                <div>
+                    <span class="contatti__etichetta">Dove ricevo</span>
+                    <span class="contatti__valore">{{ site.address }}</span>
+                    {%- if site.address_note %}<br>{{ site.address_note }}{% endif %}
                     <p>
                         Lo studio si trova a Gozzano, in una posizione comoda da raggiungere
                         anche da Borgomanero e dall'area del Lago d'Orta.
@@ -79,7 +72,6 @@
                     <a class="bottone bottone--vuoto"
                        href="https://maps.google.com/?q=Via+Santa+Rita+1,+28024+Gozzano+NO"
                        target="_blank" rel="noopener">
-                        {% include moderno/icona.html nome="luogo" %}
                         Apri le indicazioni su Google Maps
                     </a>
                 </div>
