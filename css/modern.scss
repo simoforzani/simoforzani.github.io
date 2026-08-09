@@ -505,6 +505,7 @@ a:hover { color: var(--verde-scuro); }
 .servizio {
     display: flex;
     flex-direction: column;
+    height: 100%;
     gap: .5rem;
     padding: 2rem 1.9rem;
     background-color: #fff;
