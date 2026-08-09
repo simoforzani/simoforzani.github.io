@@ -8,15 +8,19 @@ all'indirizzo [www.simonaforzanipsicologa.it](https://www.simonaforzanipsicologa
 - `_config.yml` — impostazioni del sito. Telefono, indirizzo e altri dati di
   contatto sono centralizzati qui (`phone`, `address`, `albo`, `piva`, ecc.):
   modificarli solo lì, non nelle singole pagine.
-- `_layouts/` — struttura HTML comune (`default.html`, `page.html`).
-- `_includes/` — blocchi riutilizzati tra le pagine (nav, header, footer,
-  contatti, elenco servizi...).
-- `_pages/` — le pagine del sito (una per servizio, contatti, FAQ, ecc.).
-- `_data/servizi.yml` — elenco dei servizi: nome e link. È l'unica fonte
-  usata sia dalla home sia dalla pagina "Servizi", per evitare che i due
-  elenchi vadano fuori sincrono.
+- `_layouts/moderno.html` — unico layout del sito: nav, contenuto, footer.
+- `_includes/moderno/` — blocchi riutilizzati tra le pagine (nav, footer,
+  contatti, griglia servizi, icone SVG inline, il germoglio del logo...).
+- `_pages/` — le pagine del sito (una per servizio, contatti, ecc.); la
+  home è `index.html` nella radice del progetto.
+- `_data/servizi.yml` — elenco dei servizi: nome, link, icona e descrizione.
+  È l'unica fonte usata sia dalla home sia dalla pagina "Servizi", per
+  evitare che i due elenchi vadano fuori sincrono.
 - `_data/social.yml` — icone e link social mostrati nel footer.
-- `_sass/`, `css/` — fogli di stile (SCSS).
+- `css/modern.scss` — unico foglio di stile del sito (nessun framework
+  esterno: niente Bootstrap, jQuery o Font Awesome).
+- `js/moderno.js` — menu mobile, ombra della navbar allo scroll e comparsa
+  progressiva delle sezioni: vanilla JS, nessuna libreria.
 - `img/` — immagini del sito.
 
 ## Vedere il sito in locale
