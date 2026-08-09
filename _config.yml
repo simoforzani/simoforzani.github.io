@@ -11,6 +11,10 @@ lang: it
 # Contatti e sede (usati in tutto il sito: modifica solo qui)
 phone: "+39 320 210 32 22"
 phone_link: "+393202103222"
+# Link WhatsApp: numero in formato internazionale senza + né spazi, e messaggio
+# già pronto nella chat (l'utente può comunque modificarlo prima di inviare)
+whatsapp_link: "393202103222"
+whatsapp_text: "Buongiorno, ho visto il suo sito e vorrei qualche informazione."
 address: Via Santa Rita 1, 28024 Gozzano (NO)
 address_note: presso Studio Kairos
 

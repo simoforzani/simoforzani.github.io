@@ -1,0 +1,5 @@
+{%- comment -%}
+  Link alla chat WhatsApp, con messaggio già pronto. Il numero e il testo
+  stanno in _config.yml, così si modificano in un punto solo.
+{%- endcomment -%}
+https://wa.me/{{ site.whatsapp_link }}?text={{ site.whatsapp_text | url_encode }}

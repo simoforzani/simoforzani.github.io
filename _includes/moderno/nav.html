@@ -1,4 +1,5 @@
 {%- assign base = site.baseurl -%}
+{%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
 <nav class="nav" id="nav">
     <div class="contenitore nav__interno">
 
@@ -21,9 +22,10 @@
             <li><a href="#metodo">Come lavoro</a></li>
             <li><a href="{{ base }}/diconodime">Dicono di me</a></li>
             <li>
-                <a class="bottone bottone--pieno" href="tel:{{ site.phone_link }}">
-                    {% include moderno/icona.html nome="telefono" %}
-                    Prenota un colloquio
+                <a class="bottone bottone--pieno" href="{{ wa | strip }}"
+                   target="_blank" rel="noopener">
+                    {% include moderno/icona.html nome="whatsapp" %}
+                    Scrivimi su WhatsApp
                 </a>
             </li>
         </ul>

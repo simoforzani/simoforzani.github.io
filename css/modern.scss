@@ -400,6 +400,15 @@ a:hover { color: var(--verde-scuro); }
     gap: .8rem;
 }
 
+.hero__nota {
+    margin: 1.4rem 0 0;
+    font-size: .95rem;
+    color: var(--testo-tenue);
+}
+
+.hero__nota a { color: var(--verde); text-decoration: none; border-bottom: 1px solid rgba(31, 90, 50, .3); }
+.hero__nota a:hover { border-bottom-color: var(--verde); }
+
 /* ==========================================================================
    6. Citazione
    ========================================================================== */

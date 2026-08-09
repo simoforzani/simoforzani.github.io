@@ -28,13 +28,15 @@ noindex: true
             <li>Genitorialità</li>
         </ul>
 
+        {%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
         <div class="hero__azioni">
-            <a class="bottone bottone--pieno" href="tel:{{ site.phone_link }}">
-                {% include moderno/icona.html nome="telefono" %}
-                {{ site.phone }}
+            <a class="bottone bottone--pieno" href="{{ wa | strip }}" target="_blank" rel="noopener">
+                {% include moderno/icona.html nome="whatsapp" %}
+                Scrivimi su WhatsApp
             </a>
             <a class="bottone bottone--vuoto" href="#servizi">Scopri i percorsi</a>
         </div>
+        <p class="hero__nota">Oppure chiamami al <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
     </div>
 </section>
 
@@ -172,6 +174,15 @@ noindex: true
 
             <div>
                 <ul class="contatti__lista">
+                    <li>
+                        <a href="{{ wa | strip }}" target="_blank" rel="noopener">
+                            {% include moderno/icona.html nome="whatsapp" %}
+                            <span>
+                                <span class="contatti__etichetta">WhatsApp</span>
+                                <span class="contatti__valore">Scrivimi un messaggio</span>
+                            </span>
+                        </a>
+                    </li>
                     <li>
                         <a href="tel:{{ site.phone_link }}">
                             {% include moderno/icona.html nome="telefono" %}
