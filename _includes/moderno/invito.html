@@ -1,0 +1,39 @@
+{%- comment -%}
+  Chiusura delle pagine servizio: l'invito a farsi sentire e, sotto, la sede.
+
+  Sta qui perché chi finisce di leggere una pagina servizio non aveva alcun
+  modo di agire: doveva risalire alla navbar. Tiene insieme anche il nome del
+  comune nel testo, che per uno studio è ciò che conta nelle ricerche.
+
+  Passa online="si" nelle pagine dove il percorso si può fare anche a distanza.
+{%- endcomment -%}
+{%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
+<aside class="invito rivela">
+    <span class="occhiello">Parliamone</span>
+    <h2>Il primo colloquio non impegna a nulla</h2>
+    <p>
+        Se hai un dubbio, o vuoi semplicemente capire se questo percorso può
+        essere utile a tuo figlio, scrivimi: ti rispondo io.
+    </p>
+
+    <div class="invito__azioni">
+        <a class="bottone bottone--pieno" href="{{ wa | strip }}" target="_blank" rel="noopener">
+            {% include moderno/icona.html nome="whatsapp" %}
+            Scrivimi su WhatsApp
+        </a>
+        <a class="bottone bottone--vuoto" href="tel:{{ site.phone_link }}">
+            {% include moderno/icona.html nome="telefono" %}
+            {{ site.phone }}
+        </a>
+    </div>
+
+    <p class="invito__sede">
+        {% include moderno/icona.html nome="luogo" %}
+        <span>
+            Ricevo su appuntamento in {{ site.address }}{% if site.address_note %}, {{ site.address_note }}{% endif %}:
+            a pochi minuti da Borgomanero e dal Lago d'Orta, facilmente raggiungibile
+            da tutta la provincia di Novara.{% if include.online %}
+            Questo percorso può svolgersi <strong>anche online</strong>, tramite videochiamata.{% endif %}
+        </span>
+    </p>
+</aside>

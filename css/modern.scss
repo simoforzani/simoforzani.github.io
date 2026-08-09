@@ -889,23 +889,51 @@ section[id] { scroll-margin-top: 90px; }
     background-color: var(--verde-chiaro);
 }
 
-/* Riga con la sede, in fondo alle pagine servizio */
-.dove-ricevo {
-    display: flex;
-    align-items: flex-start;
-    gap: .8rem;
-    margin-top: 3rem;
-    padding: 1.1rem 1.3rem;
-    background-color: var(--verde-tenue);
-    border-radius: var(--raggio-s);
-    font-size: .95rem;
+/* Invito a farsi sentire, in chiusura delle pagine servizio: la sede sta
+   dentro lo stesso riquadro, separata da un filo. */
+.invito {
+    margin-top: 3.5rem;
+    padding: clamp(1.8rem, 4vw, 2.6rem);
+    background-color: #fff;
+    border: 1px solid var(--bordo);
+    border-radius: var(--raggio);
+    box-shadow: var(--ombra);
+    text-align: center;
 }
 
-.dove-ricevo__icona {
-    width: 1.4em;
-    height: 1.4em;
-    color: var(--verde);
-    margin-top: .1em;
+.invito h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: .5em;
+}
+
+/* Solo il paragrafo introduttivo: la riga della sede ha margini suoi */
+.invito > p:first-of-type { margin-bottom: 1.8rem; }
+
+.invito__azioni {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    justify-content: center;
+}
+
+.invito__sede {
+    display: flex;
+    align-items: flex-start;
+    gap: .7rem;
+    margin: 2rem 0 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--bordo);
+    text-align: left;
+    font-size: .9rem;
+    color: var(--testo-tenue);
+}
+
+.invito__sede svg {
+    width: 1.3em;
+    height: 1.3em;
+    flex: none;
+    color: var(--verde-chiaro);
+    margin-top: .15em;
 }
 
 /* Percorsi correlati: le stesse schede della griglia servizi, in coda all'articolo */
