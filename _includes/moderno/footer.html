@@ -1,0 +1,52 @@
+<footer class="piede">
+    <div class="contenitore">
+
+        <div class="piede__griglia">
+
+            <div>
+                <div class="piede__marchio">
+                    {% include moderno/germoglio.html %}
+                    <span>
+                        <span class="piede__nome">Dott.ssa Simona Forzani</span>
+                        Psicologa dell'età evolutiva
+                    </span>
+                </div>
+                <ul class="piede__social">
+                    {%- for account in site.data.social %}
+                    <li>
+                        <a href="{{ account.link }}" aria-label="{{ account.label }}"{% if account.link contains "http" %} target="_blank" rel="noopener"{% endif %}>
+                            {% include moderno/icona.html nome=account.icona %}
+                        </a>
+                    </li>
+                    {%- endfor %}
+                </ul>
+            </div>
+
+            <div>
+                <h4>Servizi</h4>
+                <ul>
+                    {%- for servizio in site.data.servizi %}{% unless servizio.bozza %}
+                    <li><a href="{{ site.baseurl }}{{ servizio.url }}">{{ servizio.nome }}</a></li>
+                    {% endunless %}{% endfor -%}
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></li>
+                    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+                    <li>{{ site.address }}</li>
+                    {%- if site.address_note %}<li>{{ site.address_note }}</li>{% endif -%}
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="piede__legale">
+            <p>{{ site.albo }}{% if site.piva %} &middot; P. IVA {{ site.piva }}{% endif %}</p>
+            <p>&copy; {{ site.time | date: "%Y" }} Simona Forzani</p>
+        </div>
+
+    </div>
+</footer>

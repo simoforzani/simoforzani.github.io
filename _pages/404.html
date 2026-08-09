@@ -1,18 +1,20 @@
 ---
-layout: page
+layout: moderno
 lang: it
-title: 404 - Page not found
-description: Mi spiace, la pagina che stai cercando non è disponibile.
+title: Pagina non trovata
+description: >-
+  Mi spiace, la pagina che stai cercando non è disponibile.
 permalink: /404.html
+noindex: true
 ---
 
-<section id="404">
-    <div class="container">
-        <div class="row">
-            <p>
-                Mi spiace, la pagina che stai cercando non è disponibile.
-                <a href="{{ site.baseurl }}/">torna alla homepage</a>.
-            </p>
-        </div>
+<section class="sezione errore-404">
+    <div class="contenitore contenitore--stretto">
+        {% include moderno/germoglio.html titolo="Germoglio, simbolo della crescita" %}
+        <h1>Pagina non trovata</h1>
+        <p>
+            Mi spiace, la pagina che stai cercando non è disponibile.
+        </p>
+        <a class="bottone bottone--pieno" href="{{ site.baseurl }}/">Torna alla home</a>
     </div>
 </section>

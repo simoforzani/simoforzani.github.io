@@ -1,4 +1,11 @@
 _site/
 .sass-cache/
-gemfile.lock
-.DS_store
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock
+.DS_Store
+
+# Ambiente per l'anteprima locale (vedi README.md)
+Gemfile.dev.lock
+.bundle/
+vendor/bundle/

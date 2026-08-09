@@ -1,0 +1,30 @@
+# Gemfile SOLO per l'anteprima in locale.
+#
+# GitHub Pages compila il sito con il Gemfile principale (che usa la gem
+# `github-pages`), su un'infrastruttura con una versione di Ruby già
+# compatibile: quel Gemfile non va toccato.
+#
+# In locale, su Ruby moderno (4.x), la gem `github-pages` non parte perché
+# fissa Jekyll 3.9 / Liquid 4.0.3, che usano API di Ruby rimosse nelle
+# versioni recenti. Questo Gemfile usa un Jekyll aggiornato solo per poter
+# vedere il sito sul proprio computer.
+source 'https://rubygems.org'
+
+gem 'jekyll', '~> 4.3'
+gem 'webrick'
+
+# Plugin usati dal sito (vedi _config.yml -> plugins)
+gem 'jekyll-sitemap'
+gem 'jekyll-feed'
+
+# _config.yml imposta "theme: jekyll-theme-cayman" per compatibilità con
+# GitHub Pages, anche se il sito non usa gli asset del tema (layout e CSS
+# sono tutti custom in _layouts/_sass). Jekyll richiede comunque la gem.
+gem 'jekyll-theme-cayman'
+
+# Librerie rimosse dalla libreria standard di Ruby a partire dalla 3.4,
+# ma ancora usate da Jekyll e dalle sue dipendenze.
+gem 'csv'
+gem 'base64'
+gem 'logger'
+gem 'bigdecimal'

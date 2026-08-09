@@ -1,0 +1,79 @@
+{%- comment -%}
+  Sezione contatti completa (intro + lista + mappa): usata sia in home sia
+  nella pagina /contatti/ dedicata.
+{%- endcomment -%}
+{%- capture wa -%}{%- include moderno/whatsapp.html -%}{%- endcapture -%}
+<section class="sezione sezione--crema" id="contatti">
+    <div class="contenitore">
+
+        <div class="sezione__intro rivela">
+            <span class="occhiello">Contatti</span>
+            <h2>Parliamone</h2>
+            <p>
+                Se hai un dubbio o vuoi capire se un percorso può essere utile,
+                scrivimi o chiamami: il primo contatto non impegna a nulla.
+            </p>
+        </div>
+
+        <div class="contatti rivela">
+
+            <div>
+                <ul class="contatti__lista">
+                    <li>
+                        <a href="{{ wa | strip }}" target="_blank" rel="noopener">
+                            {% include moderno/icona.html nome="whatsapp" %}
+                            <span>
+                                <span class="contatti__etichetta">WhatsApp</span>
+                                <span class="contatti__valore">Scrivimi un messaggio</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="tel:{{ site.phone_link }}">
+                            {% include moderno/icona.html nome="telefono" %}
+                            <span>
+                                <span class="contatti__etichetta">Telefono</span>
+                                <span class="contatti__valore">{{ site.phone }}</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:{{ site.email }}">
+                            {% include moderno/icona.html nome="email" %}
+                            <span>
+                                <span class="contatti__etichetta">Email</span>
+                                <span class="contatti__valore">{{ site.email }}</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://maps.google.com/?q=Via+Santa+Rita+1,+28024+Gozzano+NO"
+                           target="_blank" rel="noopener">
+                            {% include moderno/icona.html nome="luogo" %}
+                            <span>
+                                <span class="contatti__etichetta">Studio</span>
+                                <span class="contatti__valore">{{ site.address }}</span><br>
+                                {{ site.address_note }}
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <p class="contatti__nota">
+                    Se sei troppo lontano, possiamo organizzare un <strong>incontro online</strong>:
+                    scrivimi per informazioni.
+                </p>
+            </div>
+
+            <div class="contatti__mappa">
+                <iframe
+                    src="https://maps.google.com/maps?q=Via%20Santa%20Rita%201%2C%2028024%20Gozzano%20NO&amp;hl=it&amp;z=16&amp;output=embed"
+                    title="Mappa dello studio in via Santa Rita 1, Gozzano (NO)"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen></iframe>
+            </div>
+
+        </div>
+
+    </div>
+</section>

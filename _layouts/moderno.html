@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    {%- if page.title and page.url != "/" -%}
+        {%- assign page_title = page.title | append: " | " | append: site.title -%}
+    {%- else -%}
+        {%- assign page_title = site.title -%}
+    {%- endif -%}
+    {%- if page.description and page.description != "" -%}
+        {%- assign page_description = page.description -%}
+    {%- else -%}
+        {%- assign page_description = site.description -%}
+    {%- endif -%}
+    {%- assign page_url = page.url | absolute_url -%}
+    {%- assign share_image = "/img/logo/logo.png" | absolute_url -%}
+
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_description | strip_newlines | strip }}">
+    <meta name="author" content="Simona Forzani">
+    <link rel="canonical" href="{{ page_url }}">
+    {%- if page.noindex %}
+    <meta name="robots" content="noindex, follow">
+    {%- endif %}
+
+    <meta name="theme-color" content="#1f5a32">
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta property="og:title" content="{{ page_title }}">
+    <meta property="og:description" content="{{ page_description | strip_newlines | strip }}">
+    <meta property="og:url" content="{{ page_url }}">
+    <meta property="og:image" content="{{ share_image }}">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="{{ site.baseurl }}/img/logo/logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="{{ site.baseurl }}/img/logo/logo.png">
+
+    <!-- Tipografia: serif del biglietto per i titoli, sans geometrica per il testo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap">
+
+    <link rel="stylesheet" href="{{ site.baseurl }}/css/modern.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Psychologist",
+      "name": "Simona Forzani - Psicologa dell'età evolutiva",
+      "url": {{ site.url | jsonify }},
+      "image": {{ share_image | jsonify }},
+      "description": {{ site.description | strip_newlines | strip | jsonify }},
+      "telephone": {{ site.phone | jsonify }},
+      "email": {{ site.email | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Via Santa Rita 1",
+        "addressLocality": "Gozzano",
+        "addressRegion": "NO",
+        "postalCode": "28024",
+        "addressCountry": "IT"
+      },
+      "areaServed": "Provincia di Novara",
+      "sameAs": [
+        "https://www.facebook.com/simonaforzanipsicologa",
+        "https://www.linkedin.com/in/simonaforzani/"
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <a href="#contenuto" class="sr-only">Vai al contenuto</a>
+
+    {% include moderno/nav.html %}
+
+    <main id="contenuto">
+        {{ content }}
+    </main>
+
+    {% include moderno/footer.html %}
+
+    <script src="{{ site.baseurl }}/js/moderno.js" defer></script>
+</body>
+</html>
