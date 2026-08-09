@@ -1,0 +1,12 @@
+{%- comment -%}
+  Blocco "percorsi correlati" in fondo alle pagine servizio: collega tra loro
+  percorsi che nella pratica si susseguono, così chi legge trova subito il passo
+  successivo (e i motori di ricerca trovano dei link tra le pagine).
+
+  Uso: {% include moderno/correlati.html voci="/potenziamento/,/metododistudio/" %}
+  L'ordine delle schede segue _data/servizi.yml, non quello di `voci`.
+{%- endcomment -%}
+<aside class="correlati">
+    <h2>Potrebbe interessarti anche</h2>
+    {% include moderno/servizi-griglia.html voci=include.voci %}
+</aside>

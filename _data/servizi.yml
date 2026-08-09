@@ -3,42 +3,42 @@
 # `descrizione` e `icona` sono usate dalle schede del nuovo design.
 
 - nome: Valutazioni degli apprendimenti e DSA
-  url: /valutazione
+  url: /valutazione/
   icona: libro
   descrizione: >-
     Un percorso di valutazione per capire come tuo figlio legge, scrive e calcola,
     e dare un nome alle difficoltà che incontra a scuola.
 
 - nome: Metodo di studio
-  url: /metododistudio
+  url: /metododistudio/
   icona: bussola
   descrizione: >-
     Incontri individuali per imparare a organizzare il lavoro, comprendere i testi
     e studiare con più autonomia e meno fatica.
 
 - nome: Potenziamento delle abilità
-  url: /potenziamento
+  url: /potenziamento/
   icona: crescita
   descrizione: >-
     Attività mirate e strutturate per allenare le abilità più fragili
     e vedere miglioramenti concreti, misurabili nel tempo.
 
 - nome: Consulenza genitoriale
-  url: /consulenzagenitori
+  url: /consulenzagenitori/
   icona: cuore
   descrizione: >-
     Uno spazio di confronto per orientarti in un momento difficile
     e capire come sostenere tuo figlio. Anche online.
 
 - nome: Plusdotazione
-  url: /plusdotazione
+  url: /plusdotazione/
   icona: stella
   descrizione: >-
     Valutazione e accompagnamento per bambini e ragazzi ad alto potenziale
     cognitivo, a scuola e nelle relazioni.
 
 - nome: Supporto psicologico
-  url: /sostegnopsicologico
+  url: /sostegnopsicologico/
   icona: dialogo
   descrizione: >-
     Uno spazio di ascolto per bambini e ragazzi che attraversano un cambiamento

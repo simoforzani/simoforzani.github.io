@@ -1,9 +1,14 @@
 {%- comment -%}
   Griglia delle schede servizio: usata sia in home sia nella pagina /servizi/,
   così restano sempre sincronizzate con _data/servizi.yml.
+
+  Parametro opzionale `voci`: elenco di url separati da virgola (senza spazi).
+  Se presente, mostra solo quei servizi — è così che il blocco "percorsi
+  correlati" riusa le stesse schede.
 {%- endcomment -%}
+{%- if include.voci -%}{%- assign filtro = include.voci | split: "," -%}{%- endif -%}
 <ul class="servizi">
-    {%- for servizio in site.data.servizi %}{% unless servizio.bozza %}
+    {%- for servizio in site.data.servizi %}{% unless servizio.bozza %}{% if filtro == nil or filtro contains servizio.url %}
     <li class="rivela">
         <a class="servizio" href="{{ site.baseurl }}{{ servizio.url }}">
             {% include moderno/icona.html nome=servizio.icona classe="servizio__icona" %}
@@ -14,5 +19,5 @@
             </span>
         </a>
     </li>
-    {% endunless %}{% endfor -%}
+    {% endif %}{% endunless %}{% endfor -%}
 </ul>
