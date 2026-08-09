@@ -1,0 +1,32 @@
+{%- assign base = site.baseurl -%}
+<nav class="nav" id="nav">
+    <div class="contenitore nav__interno">
+
+        <a class="nav__marchio" href="{{ base }}/anteprima/">
+            {% include moderno/germoglio.html %}
+            <span>
+                <span class="nav__nome">Simona Forzani</span>
+                <span class="nav__ruolo">Psicologa dell'età evolutiva</span>
+            </span>
+        </a>
+
+        <button class="nav__toggle" id="navToggle" type="button"
+                aria-expanded="false" aria-controls="navVoci" aria-label="Apri il menu">
+            {% include moderno/icona.html nome="menu" %}
+        </button>
+
+        <ul class="nav__voci" id="navVoci">
+            <li><a href="#chi-sono">Chi sono</a></li>
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#metodo">Come lavoro</a></li>
+            <li><a href="{{ base }}/diconodime">Dicono di me</a></li>
+            <li>
+                <a class="bottone bottone--pieno" href="tel:{{ site.phone_link }}">
+                    {% include moderno/icona.html nome="telefono" %}
+                    Prenota un colloquio
+                </a>
+            </li>
+        </ul>
+
+    </div>
+</nav>

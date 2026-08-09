@@ -1,20 +1,45 @@
 # Elenco dei servizi: unica fonte per la home e per la pagina Servizi.
 # Per aggiungerne uno, crea la pagina in _pages/ e aggiungi una voce qui.
+# `descrizione` e `icona` sono usate dalle schede del nuovo design.
 
 - nome: Valutazioni degli apprendimenti e DSA
   url: /valutazione
+  icona: libro
+  descrizione: >-
+    Un percorso di valutazione per capire come tuo figlio legge, scrive e calcola,
+    e dare un nome alle difficoltà che incontra a scuola.
 
 - nome: Metodo di studio
   url: /metododistudio
+  icona: bussola
+  descrizione: >-
+    Incontri individuali per imparare a organizzare il lavoro, comprendere i testi
+    e studiare con più autonomia e meno fatica.
 
 - nome: Potenziamento
   url: /potenziamento
+  icona: crescita
+  descrizione: >-
+    Attività mirate e strutturate per allenare le abilità più fragili
+    e vedere miglioramenti concreti, misurabili nel tempo.
 
 - nome: Consulenza ai genitori
   url: /consulenzagenitori
+  icona: cuore
+  descrizione: >-
+    Uno spazio dedicato a te, per orientarti in un momento difficile
+    e capire come sostenere tuo figlio. Anche online.
 
 - nome: Plusdotazione
   url: /plusdotazione
+  icona: stella
+  descrizione: >-
+    Valutazione e accompagnamento per bambini e ragazzi ad alto potenziale
+    cognitivo, a scuola e nelle relazioni.
 
 - nome: Sostegno psicologico
   url: /sostegnopsicologico
+  icona: dialogo
+  descrizione: >-
+    Colloqui per bambini, ragazzi e genitori che attraversano un cambiamento
+    o un momento di difficoltà.

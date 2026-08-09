@@ -1,0 +1,48 @@
+<footer class="piede">
+    <div class="contenitore">
+
+        <div class="piede__griglia">
+
+            <div>
+                <div class="piede__marchio">
+                    {% include moderno/germoglio.html %}
+                    <span>
+                        <span class="piede__nome">Dott.ssa Simona Forzani</span>
+                        Psicologa dell'età evolutiva
+                    </span>
+                </div>
+                <ul class="piede__social">
+                    <li><a href="https://www.facebook.com/simonaforzanipsicologa" target="_blank" rel="noopener" aria-label="Seguimi su Facebook">{% include moderno/icona.html nome="facebook" %}</a></li>
+                    <li><a href="https://www.linkedin.com/in/simonaforzani/" target="_blank" rel="noopener" aria-label="Il mio profilo LinkedIn">{% include moderno/icona.html nome="linkedin" %}</a></li>
+                    <li><a href="mailto:{{ site.email }}" aria-label="Scrivimi una email">{% include moderno/icona.html nome="email" %}</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Servizi</h4>
+                <ul>
+                    {%- for servizio in site.data.servizi %}{% unless servizio.bozza %}
+                    <li><a href="{{ site.baseurl }}{{ servizio.url }}">{{ servizio.nome }}</a></li>
+                    {% endunless %}{% endfor -%}
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contatti</h4>
+                <ul>
+                    <li><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></li>
+                    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+                    <li>{{ site.address }}</li>
+                    {%- if site.address_note %}<li>{{ site.address_note }}</li>{% endif -%}
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="piede__legale">
+            <p>{{ site.albo }}{% if site.piva %} &middot; P. IVA {{ site.piva }}{% endif %}</p>
+            <p>&copy; {{ site.time | date: "%Y" }} Simona Forzani</p>
+        </div>
+
+    </div>
+</footer>

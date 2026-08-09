@@ -1,0 +1,42 @@
+{%- comment -%}
+  Icone SVG inline: sostituiscono Font Awesome (1,4 MB di font per una manciata
+  di simboli). Uso: {% include moderno/icona.html nome="telefono" %}
+{%- endcomment -%}
+{%- capture svg_apri -%}
+<svg class="icona {{ include.classe }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+{%- endcapture -%}
+{{ svg_apri }}
+{%- case include.nome -%}
+{%- when "telefono" -%}
+    <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/>
+{%- when "email" -%}
+    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/>
+{%- when "luogo" -%}
+    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>
+{%- when "whatsapp" -%}
+    <path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.3A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 9.2c.2-.5.4-.5.7-.5h.6c.2 0 .5 0 .7.6l.6 1.5c.1.3 0 .5-.1.7l-.4.4c-.1.2-.3.4-.1.7a6 6 0 0 0 2.8 2.4c.3.1.5 0 .7-.1l.5-.6c.2-.2.4-.2.6-.1l1.5.7c.3.1.5.3.5.5v.6c0 .3-.1.6-.5.9-.4.3-1 .5-1.5.5-1.5 0-3.6-1-5.1-2.5s-2.5-3.4-2.5-5c0-.5.2-1.1.5-1.6z"/>
+{%- when "facebook" -%}
+    <path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+{%- when "linkedin" -%}
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+{%- when "freccia" -%}
+    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+{%- when "menu" -%}
+    <path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>
+{%- when "chiudi" -%}
+    <path d="M6 6 18 18"/><path d="M18 6 6 18"/>
+{%- comment -%} Icone delle schede servizio {%- endcomment -%}
+{%- when "libro" -%}
+    <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M8 7h8"/><path d="M8 11h5"/>
+{%- when "bussola" -%}
+    <circle cx="12" cy="12" r="10"/><path d="m16 8-2.4 5.6L8 16l2.4-5.6z"/>
+{%- when "crescita" -%}
+    <path d="M3 20h18"/><path d="M7 20v-6"/><path d="M12 20V8"/><path d="M17 20v-9"/><path d="m5 8 4-4 4 3 6-5"/>
+{%- when "cuore" -%}
+    <path d="M20.4 5.6a5 5 0 0 0-7.1 0L12 6.9l-1.3-1.3a5 5 0 1 0-7.1 7.1l8.4 8.4 8.4-8.4a5 5 0 0 0 0-7.1z"/>
+{%- when "stella" -%}
+    <path d="m12 3 2.6 5.8 6.4.7-4.8 4.3 1.4 6.2-5.6-3.2-5.6 3.2 1.4-6.2L3 9.5l6.4-.7z"/>
+{%- when "dialogo" -%}
+    <path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M9 11h.01"/><path d="M13 11h.01"/><path d="M17 11h.01"/>
+{%- endcase -%}
+</svg>
