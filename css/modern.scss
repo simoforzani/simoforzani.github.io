@@ -901,7 +901,8 @@ section[id] { scroll-margin-top: 90px; }
     text-align: center;
 }
 
-.invito h2 {
+/* Esclude l'occhiello, che qui fa da titolo e va lasciato piccolo */
+.invito h2:not(.occhiello) {
     font-size: clamp(1.5rem, 3vw, 2rem);
     margin-bottom: .5em;
 }
