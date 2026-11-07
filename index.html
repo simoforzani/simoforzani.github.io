@@ -35,7 +35,9 @@ permalink: /
             </a>
             <a class="bottone bottone--vuoto" href="#servizi">Scopri i percorsi</a>
         </div>
-        <p class="hero__nota">Oppure chiamami al <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
+        {%- assign instagram = site.data.social | where: "icona", "instagram" | first %}
+        <p class="hero__nota">Oppure chiamami al <a href="tel:{{ site.phone_link }}">{{ site.phone }}</a>
+            {%- if instagram %} · seguimi su <a href="{{ instagram.link }}" target="_blank" rel="noopener">Instagram</a>{% endif %}</p>
     </div>
 </section>
 
